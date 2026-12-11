@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controla tu aprendizaje</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="wrap site-header">
+  <a class="brand" href="#">CONTROLA<small>TU APRENDIZAJE</small></a>
+  <nav class="nav"><a href="#como-funciona">Cómo funciona</a><a href="#por-que">Por qué te ayudará</a></nav>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <span class="badge">En desarrollo / Lista de espera abierta</span>
+    <h1 class="display">Analiza tus estudios.<br>Aprende mejor.</h1>
+    <p class="lead">Registra tus sesiones de estudio, analiza cómo aprendes y recibe consejos para organizarte mejor.</p>
+    <form class="form" novalidate>
+      <label class="form-label" for="email">Entérate cuando esté lista.</label>
+      <div class="signup">
+        <div class="field">
+          <input id="email" type="email" placeholder="Tu correo electrónico" autocomplete="email" aria-describedby="form-msg">
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        </div>
+        <button class="btn" type="button" id="signup-btn">Me apunto</button>
+      </div>
+      <div class="legal">
+        <p>Al apuntarte, aceptas recibir novedades sobre el lanzamiento.</p>
+        <p>Podrás darte de baja cuando quieras.</p>
+        <p>Al apuntarte, aceptas las políticas de privacidad.</p>
+      </div>
+    </form>
+  </div>
+
+  <aside class="panel" aria-label="Ejemplo de la app">
+    <p class="panel-title">Tu espacio de estudio</p>
+    <div class="timer">
+      <p class="timer-label">Materia:</p>
+      <p class="timer-subject">Matemáticas</p>
+      <p class="timer-time">00:42:18</p>
+      <div class="progress"><span></span></div>
+      <div class="timer-actions"><button type="button">II Pausar</button><button type="button">Finalizar sesión</button></div>
+    </div>
+    <div class="week">
+      <div class="week-head"><span>Esta semana</span><span>8 h 25 min</span></div>
+      <div class="bars">
+        <div class="bar" style="--h:40px"><i></i>L</div>
+        <div class="bar" style="--h:60px"><i></i>M</div>
+        <div class="bar" style="--h:50px"><i></i>X</div>
+        <div class="bar is-peak" style="--h:84px"><i></i>J</div>
+        <div class="bar" style="--h:68px"><i></i>V</div>
+        <div class="bar" style="--h:32px"><i></i>S</div>
+        <div class="bar" style="--h:18px"><i></i>D</div>
+      </div>
+    </div>
+    <p class="panel-note">Diseño orientativo · Datos de ejemplo</p>
+  </aside>
+</section>
+
+<div class="strip"><div class="wrap"><div class="strip-list">
+  <span>Optimiza tus estudios</span><span>ESO y Bachillerato</span><span>Formación profesional</span><span>Universidad</span>
+</div></div></div>
+
+<!-- CÓMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="wrap how">
+    <div>
+      <span class="kicker">Controla tu aprendizaje / Cómo funciona</span>
+      <h2 class="display">De tu tiempo a tu próximo plan de estudio.</h2>
+      <p class="lead">El reloj registra tus sesiones. La app analiza tus hábitos y te propone ajustes para organizar mejor la siguiente.</p>
+    </div>
+    <ol class="steps">
+      <li><b>01</b><strong>Registra</strong><span>Pon en marcha el reloj al empezar y deténlo al terminar.</span></li>
+      <li><b>02</b><strong>Analiza</strong><span>Revisa cuánto estudias y cómo repartes tus sesiones.</span></li>
+      <li><b>03</b><strong>Ajusta</strong><span>Usa los consejos de tu perfil para planificar la próxima sesión.</span></li>
+    </ol>
+  </div>
+
+  <div class="dark">
+    <div class="wrap section">
+      <div>
+        <span class="kicker on-dark" style="color:var(--teal)">01 / Del registro al análisis</span>
+        <h2 class="h2">¿Cómo repartes tu estudio?</h2>
+        <p class="lead">El perfil reúne tus sesiones para que veas cuánto estudias, con qué frecuencia y cómo se reparte el tiempo a lo largo de la semana.</p>
+        <div class="callout"><strong>Lo que muestra esta semana</strong>La mitad del tiempo de estudio se concentró el domingo: 60 de los 120 minutos registrados.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-head"><span>Tu semana de estudio</span><span class="tag">Datos de ejemplo</span></div>
+        <dl class="stats">
+          <div><dd>2 h</dd><dt>Tiempo total</dt></div>
+          <div><dd>3</dd><dt>Sesiones</dt></div>
+          <div><dd>40 min</dd><dt>Media por sesión</dt></div>
+        </dl>
+        <p class="mini-title">Minutos por día</p>
+        <div class="row" style="--w:42%"><span>Lun</span><span class="track"><i></i></span><output>25 min</output></div>
+        <div class="row" style="--w:58%"><span>Jue</span><span class="track"><i></i></span><output>35 min</output></div>
+        <div class="row is-peak" style="--w:100%"><span>Dom</span><span class="track"><i></i></span><output>60 min</output></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap block">
+    <span class="kicker">02 / Del análisis a la acción</span>
+    <div class="block-head">
+      <h2 class="h2">¿Qué puedes cambiar?</h2>
+      <p>Así podrían ser los consejos para esa semana. Prueba uno y decide si te ayuda.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="kicker">Reparte el tiempo</span><h3>No lo dejes todo para el domingo.</h3><p>En el ejemplo, el domingo concentra la mitad del estudio. Puedes mover parte de ese bloque a otro día.</p><p class="try">Prueba: pasa 25 de esos 60 min al miércoles.</p></article>
+      <article class="card"><span class="kicker">Define una meta</span><h3>Empieza por una tarea concreta.</h3><p>Si tienes una sesión corta, elige qué quieres terminar en vez de intentar abarcar todo el tema.</p><p class="try">Prueba: resuelve tres ejercicios sin mirar los apuntes.</p></article>
+      <article class="card"><span class="kicker">Revisa tu plan</span><h3>Comprueba si el cambio te ayuda.</h3><p>Al final de la semana, mira cómo has repartido el tiempo y piensa qué te ha facilitado estudiar.</p><p class="try">Prueba: conserva el cambio que mejor encaje en tu rutina.</p></article>
+    </div>
+  </div>
+</section>
+
+<div class="strip strip--text"><div class="wrap"><span>Mide tu tiempo. Entiende tu ritmo. Ajusta tu plan.</span><small>CONTROLA TU APRENDIZAJE / APP EN DESARROLLO</small></div></div>
+
+<!-- POR QUÉ TE AYUDARÁ -->
+<section id="por-que">
+  <div class="dark">
+    <div class="wrap intro">
+      <div>
+        <span class="kicker on-dark" style="color:var(--teal)">Controla tu aprendizaje / Por qué te ayudará</span>
+        <h2 class="display">Estudia con un plan que encaje contigo.</h2>
+        <p class="lead">No siempre necesitas estudiar más. Saber cómo usas tu tiempo te ayuda a decidir qué repasar, cuándo hacerlo y qué cambiar si tu plan no funciona.</p>
+      </div>
+      <div class="quote-stack">
+        <div class="quote"><span>Antes de mirar tus hábitos</span><p>«¿Estoy estudiando lo suficiente?»</p></div>
+        <div class="quote is-accent"><span>Con tus sesiones a la vista</span><p>«¿Qué puedo ajustar esta semana?»</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap block">
+    <span class="kicker">Lo que cambia en tu día a día</span>
+    <div class="block-head"><h2 class="h2">De las dudas a un próximo paso.</h2></div>
+    <div class="cards">
+      <article class="card"><p class="num">01</p><h3>Ves dónde va tu tiempo</h3><p>El registro te permite comparar lo que pensabas estudiar con lo que hiciste. Así puedes detectar si siempre dejas una asignatura para el final.</p></article>
+      <article class="card"><p class="num">02</p><h3>Preparas mejor cada sesión</h3><p>A partir de los consejos de tu perfil, puedes elegir un objetivo que quepa en el tiempo que tienes: por ejemplo, resolver tres ejercicios en 25 minutos.</p></article>
+      <article class="card"><p class="num">03</p><h3>Construyes una rutina realista</h3><p>Al revisar varias sesiones, puedes ver si tu plan cabe en tu semana y ajustar lo que no encaja, sin empezar de cero.</p></article>
+    </div>
+  </div>
+
+  <div class="compare-wrap"><div class="wrap">
+    <span class="kicker">Ejemplo / Preparar un examen</span>
+    <h2 class="h2">Mismo tiempo, mejor repartido.</h2>
+    <p class="lead">En la semana de ejemplo, la mitad del estudio cae en domingo. Si te cuesta sostener una sesión tan larga, prueba mover 25 minutos al miércoles.</p>
+    <div class="compare">
+      <article class="case"><div class="case-head"><b>Antes</b><span>2 h en total</span></div><h3>La mitad del estudio, el domingo</h3>
+        <div class="days"><div><span>Lun</span><span>25 min</span></div><div><span>Mié</span><span>Sin sesión</span></div><div><span>Jue</span><span>35 min</span></div><div><span>Dom</span><span>60 min</span></div></div></article>
+      <article class="case"><div class="case-head"><b>Ajuste propuesto</b><span>2 h en total</span></div><h3>Un día más para repasar</h3>
+        <div class="days"><div><span>Lun</span><span>25 min</span></div><div class="is-new"><span>Mié</span><span>25 min</span></div><div><span>Jue</span><span>35 min</span></div><div><span>Dom</span><span>35 min</span></div></div></article>
+    </div>
+    <p class="compare-note">Prueba dedicar esos 25 minutos a repasar un tema concreto. Al final de la semana, decide si ese reparto te resulta más fácil de mantener.</p>
+  </div></div>
+</section>
+</main>
+
+<footer class="strip strip--text"><div class="wrap"><span>No se trata de sumar horas, sino de aprovecharlas mejor.</span><small>CONTROLA TU APRENDIZAJE / APP EN DESARROLLO</small></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
